@@ -4,9 +4,12 @@ A modern, responsive landing page for **MotionForge**, a social media marketing 
 
 ---
 
+## 🌐 Live Demo
+
+🔗 **Website:** https://motionforge-silk.vercel.app
+
 ## 🚀 Features
 
-- Responsive design for desktop, tablet, and mobile
 - Modern hero section with call-to-action buttons
 - About section introducing the brand
 - Services showcase
@@ -83,16 +86,6 @@ Simply open `index.html` in your browser.
 
 Or, if you're using **VS Code**, install the **Live Server** extension and click **Go Live**.
 
----
-
-## 📱 Responsive Design
-
-The website is optimized for:
-
-- Desktop
-- Laptop
-- Tablet
-- Mobile devices
 
 ---
 
@@ -115,6 +108,7 @@ The website is optimized for:
 - Performance optimization
 - SEO enhancements
 - Blog section
+- Responsive design
 
 ---
 
@@ -130,11 +124,6 @@ The website is optimized for:
 
 ---
 
-## 📄 License
-
-This project is open-source and available under the **MIT License**.
-
----
 
 ## ⭐ Acknowledgements
 
